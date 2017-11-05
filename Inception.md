@@ -1,0 +1,2 @@
+# Description
+Our company provides free lunch for employees which is made in the company kitchen. The lunch menu is usually prepared a month in advance and has several options (vegetarian, omnivore etc). Employees would like to know what's on the menu for the current day. Also, to minimize the amount of food that will be thrown away at the end of the day, it would be nice if employees could RSVP to the lunch by certain time.
